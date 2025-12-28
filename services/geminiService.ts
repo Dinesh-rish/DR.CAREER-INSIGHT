@@ -3,7 +3,7 @@ import { SYSTEM_INSTRUCTION, STAGE_SPECIFIC_QUESTIONS } from "../constants";
 import { UserContext, Stage, CareerAnalysis } from "../types";
 
 export const generateCareerAnalysis = async (userContext: UserContext): Promise<CareerAnalysis> => {
-  const API_KEY = process.env.VITE_GEMINI_API_KEY || process.env.API_KEY;
+  const API_KEY = process.env.VITE_GEMINI_API_KEY;
   if (!API_KEY) {
     throw new Error("API Key is missing. Please check your environment configuration.");
   }
